@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ลงทะเบียนรับข้อมูลโครงการ</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<h2>ลงทะเบียนรับข้อมูลโครงการ</h2>
+
+<form action="https://script.google.com/macros/s/AKfycbzdszi0mDqcL_JcFA5Ho0vfW8RG3i5QLkQh0skYme8B6GVDt4E1OtkOmJOEILl3EL27YA/exec" method="POST">
+
+<label>ชื่อ–นามสกุล</label>
+<input name="name" required>
+
+<label>เบอร์โทร</label>
+<input name="phone" required>
+
+<label>Email</label>
+<input type="email" name="email">
+
+<label>เวลาที่สะดวกให้ติดต่อกลับ</label>
+<select name="callback">
+    <option value="เช้า">เช้า</option>
+    <option value="บ่าย">บ่าย</option>
+    <option value="เย็น">เย็น</option>
+</select>
+
+<button type="submit">ส่งข้อมูล</button>
+</form>
+
+</body>
+</html>
